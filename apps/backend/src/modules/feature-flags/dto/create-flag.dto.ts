@@ -30,6 +30,7 @@ export class CreateFeatureFlagDto {
     example: { enabled: true },
   })
   @IsObject()
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   value!: Record<string, any>;
 
   @ApiPropertyOptional({ description: 'Whether the flag is enabled', example: true })
@@ -43,5 +44,6 @@ export class CreateFeatureFlagDto {
   })
   @IsObject()
   @IsOptional()
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   rules?: Record<string, any>;
 }

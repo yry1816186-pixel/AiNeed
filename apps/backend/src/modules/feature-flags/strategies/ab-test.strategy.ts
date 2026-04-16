@@ -7,6 +7,7 @@ export interface ABTestResult {
 
 export class ABTestStrategy {
   evaluate(flag: FeatureFlag, userId: string): ABTestResult {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const variants = (flag.value as Record<string, any>).variants ?? [];
     if (!variants.length) {return { enabled: false, variant: 'control' };}
 

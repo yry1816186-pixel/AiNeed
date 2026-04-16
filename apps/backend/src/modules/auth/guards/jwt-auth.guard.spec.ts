@@ -139,6 +139,7 @@ describe("JwtAuthGuard", () => {
       jest.spyOn(
         Object.getPrototypeOf(Object.getPrototypeOf(guard)),
         "canActivate",
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       ).mockReturnValue(true as any);
 
       const result = guard.canActivate(context);

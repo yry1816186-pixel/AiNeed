@@ -98,6 +98,7 @@ export class CreateRecommendationDto {
   @ApiPropertyOptional({ description: 'User profile for personalization' })
   @IsOptional()
   @IsObject()
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   userProfile?: Record<string, any>;
 
   @ApiPropertyOptional({ description: 'Occasion filter' })

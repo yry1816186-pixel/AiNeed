@@ -57,6 +57,7 @@ export interface BodyAnalysisJobData extends BaseJobData {
 export interface RecommendationJobData extends BaseJobData {
   type: 'recommendation';
   userInput: string;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   userProfile?: Record<string, any>;
   occasion?: string;
   category?: string;

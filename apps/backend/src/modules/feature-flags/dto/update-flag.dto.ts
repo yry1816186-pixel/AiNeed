@@ -28,6 +28,7 @@ export class UpdateFeatureFlagDto {
   @ApiPropertyOptional({ description: 'Flag value configuration' })
   @IsObject()
   @IsOptional()
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   value?: Record<string, any>;
 
   @ApiPropertyOptional({ description: 'Whether the flag is enabled' })
@@ -38,5 +39,6 @@ export class UpdateFeatureFlagDto {
   @ApiPropertyOptional({ description: 'Evaluation rules' })
   @IsObject()
   @IsOptional()
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   rules?: Record<string, any>;
 }

@@ -2,6 +2,7 @@ import type { FeatureFlag } from '@prisma/client';
 
 export class PercentageStrategy {
   evaluate(flag: FeatureFlag, userId: string): boolean {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const percentage = (flag.value as Record<string, any>).percentage ?? 0;
     if (percentage <= 0) {return false;}
     if (percentage >= 100) {return true;}

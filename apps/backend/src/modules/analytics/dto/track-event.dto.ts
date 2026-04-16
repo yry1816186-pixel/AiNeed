@@ -68,6 +68,7 @@ export class TrackEventDto {
   @ApiPropertyOptional({ description: "事件元数据", type: Object })
   @IsOptional()
   @IsObject()
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   metadata?: Record<string, any>;
 
   @ApiPropertyOptional({ description: "来源" })
@@ -83,6 +84,7 @@ export class TrackEventDto {
   @ApiPropertyOptional({ description: "设备信息", type: Object })
   @IsOptional()
   @IsObject()
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   deviceInfo?: Record<string, any>;
 
   @ApiPropertyOptional({ description: "持续时间（毫秒）" })
