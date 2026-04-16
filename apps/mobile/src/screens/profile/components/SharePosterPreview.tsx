@@ -22,6 +22,7 @@ import { colors } from "@/src/theme/tokens/colors";
 import { typography } from "@/src/theme/tokens/typography";
 import { spacing } from "@/src/theme/tokens/spacing";
 import { shadows } from "@/src/theme/tokens/shadows";
+import { DesignTokens } from "../../../design-system/theme/tokens/design-tokens";
 
 interface SharePosterPreviewProps {
   nickname: string;
@@ -145,7 +146,7 @@ export const SharePosterPreview: React.FC<SharePosterPreviewProps> = ({
           end={{ x: 1, y: 0 }}
           style={styles.generateButtonGradient}
         >
-          <Ionicons name="share-outline" size={18} color="#FFFFFF" />
+          <Ionicons name="share-outline" size={18} color={DesignTokens.colors.backgrounds.primary} />
           <Text style={styles.generateButtonText}>生成海报</Text>
         </LinearGradient>
       </TouchableOpacity>
@@ -229,12 +230,12 @@ const styles = StyleSheet.create({
   avatarInitial: {
     fontSize: typography.fontSize.xl,
     fontWeight: typography.fontWeight.bold,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
   },
   nickname: {
     fontSize: typography.fontSize.lg,
     fontWeight: typography.fontWeight.bold,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
     marginTop: spacing.aliases.sm,
   },
   personalityLine: {
@@ -275,7 +276,7 @@ const styles = StyleSheet.create({
   },
   posterTagText: {
     fontSize: typography.fontSize.xs,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
     fontWeight: typography.fontWeight.medium,
   },
   watermark: {
@@ -302,7 +303,7 @@ const styles = StyleSheet.create({
   generateButtonText: {
     fontSize: typography.fontSize.base,
     fontWeight: typography.fontWeight.semibold,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
   },
   overlay: {
     flex: 1,

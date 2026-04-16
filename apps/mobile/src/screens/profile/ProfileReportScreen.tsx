@@ -30,6 +30,7 @@ import { BodyTypeCard } from "./components/BodyTypeCard";
 import { ColorSeasonCard } from "./components/ColorSeasonCard";
 import { StyleTagsCard } from "./components/StyleTagsCard";
 import { SharePosterPreview } from "./components/SharePosterPreview";
+import { DesignTokens } from "../../design-system/theme/tokens/design-tokens";
 
 type ProfileReportNavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
@@ -320,7 +321,7 @@ export const ProfileReportScreenComponent: React.FC = () => {
             end={{ x: 1, y: 1 }}
             style={styles.shareButtonGradient}
           >
-            <Ionicons name="share-social-outline" size={20} color="#FFFFFF" />
+            <Ionicons name="share-social-outline" size={20} color={DesignTokens.colors.backgrounds.primary} />
             <Text style={styles.shareButtonText}>分享我的风格画像</Text>
           </LinearGradient>
         </TouchableOpacity>
@@ -401,7 +402,7 @@ const styles = StyleSheet.create({
   emptyButtonText: {
     fontSize: typography.fontSize.base,
     fontWeight: typography.fontWeight.semibold,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
   },
   summaryCard: {
     borderRadius: spacing.borderRadius["2xl"],
@@ -430,7 +431,7 @@ const styles = StyleSheet.create({
   avatarText: {
     fontSize: typography.fontSize["2xl"],
     fontWeight: typography.fontWeight.bold,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
   },
   avatarImage: {
     width: 64,
@@ -445,7 +446,7 @@ const styles = StyleSheet.create({
   summaryName: {
     fontSize: typography.fontSize.xl,
     fontWeight: typography.fontWeight.bold,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
     marginBottom: spacing.scale[1],
   },
   summaryPersonality: {
@@ -465,7 +466,7 @@ const styles = StyleSheet.create({
   progressFill: {
     height: "100%",
     borderRadius: 3,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: DesignTokens.colors.backgrounds.primary,
   },
   progressText: {
     fontSize: typography.fontSize.xs,
@@ -501,7 +502,7 @@ const styles = StyleSheet.create({
   shareButtonText: {
     fontSize: typography.fontSize.base,
     fontWeight: typography.fontWeight.bold,
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
   },
 });
 

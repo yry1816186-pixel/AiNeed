@@ -18,6 +18,7 @@ import { orderApi, orderEnhancementApi, refundApi } from "../services/api/commer
 import type { Order } from "../types";
 import type { RootStackParamList } from "../types/navigation";
 import { theme } from '../design-system/theme';
+import { DesignTokens } from "../design-system/theme/tokens/design-tokens";
 
 type Navigation = NativeStackNavigationProp<RootStackParamList>;
 type ScreenRoute = RouteProp<RootStackParamList, "OrderDetail">;
@@ -629,7 +630,7 @@ const styles = StyleSheet.create({
   primaryFilledText: {
     fontSize: 15,
     fontWeight: "600",
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
   },
 });
 

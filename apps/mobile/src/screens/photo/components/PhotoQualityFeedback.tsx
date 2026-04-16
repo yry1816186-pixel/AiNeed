@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from "react";
 import { Animated, Dimensions, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { Ionicons } from "@/src/polyfills/expo-vector-icons";
-import { theme } from '../design-system/theme';
+import { theme } from '../../design-system/theme';
 import type { PhotoQualityResult, PhotoQualityIssue } from "../../../stores/photoStore";
-import { DesignTokens } from "../../../design-system/theme/tokens/design-tokens";
+import { DesignTokens } from "../../../design-system/theme";
 
 interface PhotoQualityFeedbackProps {
   qualityResult: PhotoQualityResult | null;
@@ -137,7 +137,7 @@ const PhotoQualityFeedback: React.FC<PhotoQualityFeedbackProps> = ({
         <View style={styles.buttonContainer}>
           {!qualityResult.isAcceptable && (
             <TouchableOpacity style={styles.retakeButton} onPress={onRetake}>
-              <Ionicons name="camera-outline" size={20} color="#FFFFFF" />
+              <Ionicons name="camera-outline" size={20} color={DesignTokens.colors.backgrounds.primary} />
               <Text style={styles.retakeButtonText}>重拍</Text>
             </TouchableOpacity>
           )}
@@ -164,7 +164,7 @@ const styles = StyleSheet.create({
   },
   card: {
     width: SCREEN_WIDTH - 64,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: DesignTokens.colors.backgrounds.primary,
     borderRadius: 20,
     padding: 24,
     alignItems: "center",
@@ -242,7 +242,7 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   retakeButtonText: {
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
     fontSize: 15,
     fontWeight: "600",
   },
@@ -258,7 +258,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   continueButtonText: {
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
     fontSize: 15,
     fontWeight: "600",
   },

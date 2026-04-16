@@ -17,7 +17,7 @@ import type { ServiceType } from "../../types/consultant";
 import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { ParamListBase } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { DesignTokens } from "../../design-system/theme/tokens/design-tokens";
+import { DesignTokens } from "../../design-system/theme";
 
 const SERVICE_TYPES = [
   { label: "全部", value: "" },
@@ -191,7 +191,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     paddingHorizontal: 16,
     paddingBottom: 12,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: DesignTokens.colors.backgrounds.primary,
   },
   headerTitle: { fontSize: 24, fontWeight: "600", color: "#1A1A1A" },
   matchButton: {
@@ -200,11 +200,11 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     borderRadius: 20,
   },
-  matchButtonText: { color: "#FFFFFF", fontSize: 14, fontWeight: "500" },
+  matchButtonText: { color: DesignTokens.colors.backgrounds.primary, fontSize: 14, fontWeight: "500" },
   filterBar: {
     paddingHorizontal: 16,
     paddingVertical: 12,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: DesignTokens.colors.backgrounds.primary,
     borderBottomWidth: 1,
     borderBottomColor: "#F0F0F0",
   },
@@ -232,7 +232,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderRadius: 24,
   },
-  matchCtaText: { color: "#FFFFFF", fontSize: 16, fontWeight: "500" },
+  matchCtaText: { color: DesignTokens.colors.backgrounds.primary, fontSize: 16, fontWeight: "500" },
   loadingContainer: { flex: 1, justifyContent: "center", alignItems: "center" },
   loadingText: { fontSize: 14, color: DesignTokens.colors.text.secondary, marginTop: 12 },
   overlay: {
@@ -245,7 +245,7 @@ const styles = StyleSheet.create({
     justifyContent: "flex-end",
   },
   bottomSheet: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: DesignTokens.colors.backgrounds.primary,
     borderTopLeftRadius: 20,
     borderTopRightRadius: 20,
     padding: 24,
@@ -279,7 +279,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#C67B5C",
     alignItems: "center",
   },
-  sheetSubmitText: { fontSize: 16, color: "#FFFFFF", fontWeight: "500" },
+  sheetSubmitText: { fontSize: 16, color: DesignTokens.colors.backgrounds.primary, fontWeight: "500" },
 });
 
 export default AdvisorListScreen;

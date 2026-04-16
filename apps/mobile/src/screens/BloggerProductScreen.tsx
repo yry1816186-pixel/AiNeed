@@ -183,12 +183,12 @@ export const BloggerProductScreen: React.FC = () => {
                 <Text style={styles.bloggerName}>{product.blogger.nickname}</Text>
                 {product.blogger.badge === "blogger" && (
                   <View style={styles.bloggerBadgeSmall}>
-                    <Ionicons name="checkmark" size={8} color="#FFFFFF" />
+                    <Ionicons name="checkmark" size={8} color={DesignTokens.colors.backgrounds.primary} />
                   </View>
                 )}
                 {product.blogger.badge === "big_v" && (
                   <View style={styles.bigVBadgeSmall}>
-                    <Ionicons name="shield-checkmark" size={8} color="#FFFFFF" />
+                    <Ionicons name="shield-checkmark" size={8} color={DesignTokens.colors.backgrounds.primary} />
                   </View>
                 )}
               </View>
@@ -224,7 +224,7 @@ export const BloggerProductScreen: React.FC = () => {
           onPress={() => setShowPurchaseSheet(true)}
           activeOpacity={0.8}
         >
-          <Ionicons name="bag-outline" size={18} color="#FFFFFF" />
+          <Ionicons name="bag-outline" size={18} color={DesignTokens.colors.backgrounds.primary} />
           <Text style={styles.purchaseBtnText}>购买此方案</Text>
         </TouchableOpacity>
       </View>
@@ -291,7 +291,7 @@ export const BloggerProductScreen: React.FC = () => {
               disabled={purchasing}
             >
               {purchasing ? (
-                <ActivityIndicator size="small" color="#FFFFFF" />
+                <ActivityIndicator size="small" color={DesignTokens.colors.backgrounds.primary} />
               ) : (
                 <Text style={styles.confirmPurchaseBtnText}>
                   确认支付 ¥{product.price.toFixed(2)}
@@ -363,7 +363,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  bloggerAvatarText: { fontSize: 18, fontWeight: "600", color: "#FFFFFF" },
+  bloggerAvatarText: { fontSize: 18, fontWeight: "600", color: DesignTokens.colors.backgrounds.primary },
   bloggerInfo: { flex: 1 },
   bloggerNameRow: { flexDirection: "row", alignItems: "center", gap: 6 },
   bloggerName: { fontSize: 15, fontWeight: "600", color: theme.colors.text },
@@ -424,7 +424,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     paddingVertical: 14,
   },
-  purchaseBtnText: { color: "#FFFFFF", fontSize: 16, fontWeight: "600" },
+  purchaseBtnText: { color: DesignTokens.colors.backgrounds.primary, fontSize: 16, fontWeight: "600" },
   sheetOverlay: {
     ...StyleSheet.absoluteFillObject,
     justifyContent: "flex-end",
@@ -434,7 +434,7 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(0,0,0,0.4)",
   },
   sheet: {
-    backgroundColor: "#FFFFFF",
+    backgroundColor: DesignTokens.colors.backgrounds.primary,
     borderTopLeftRadius: 20,
     borderTopRightRadius: 20,
     paddingHorizontal: 16,
@@ -492,7 +492,7 @@ const styles = StyleSheet.create({
     marginTop: 20,
   },
   confirmPurchaseBtnDisabled: { opacity: 0.5 },
-  confirmPurchaseBtnText: { color: "#FFFFFF", fontSize: 16, fontWeight: "600" },
+  confirmPurchaseBtnText: { color: DesignTokens.colors.backgrounds.primary, fontSize: 16, fontWeight: "600" },
   successContainer: {
     flex: 1,
     alignItems: "center",
@@ -518,7 +518,7 @@ const styles = StyleSheet.create({
     paddingVertical: 14,
     marginTop: 24,
   },
-  viewSchemeBtnText: { color: "#FFFFFF", fontSize: 16, fontWeight: "600" },
+  viewSchemeBtnText: { color: DesignTokens.colors.backgrounds.primary, fontSize: 16, fontWeight: "600" },
 });
 
 export default BloggerProductScreen;

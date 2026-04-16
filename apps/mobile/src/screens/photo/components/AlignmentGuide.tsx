@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useMemo } from "react";
 import { Animated, StyleSheet, Text, View } from "react-native";
 import type { AlignmentStatus } from "../../../hooks/useReferenceLines";
-import { DesignTokens } from "../../../design-system/theme/tokens/design-tokens";
+import { DesignTokens } from "../../../design-system/theme";
 
 interface AlignmentGuideProps {
   alignmentStatus: AlignmentStatus | null;
@@ -112,7 +112,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
   },
   text: {
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
     fontSize: 15,
     fontWeight: "600",
   },

@@ -8,7 +8,7 @@ import {
 } from "react-native-image-picker";
 import { Ionicons } from "../../../polyfills/expo-vector-icons";
 import Animated, { SlideInRight } from "react-native-reanimated";
-import { theme, Colors, Spacing, BorderRadius } from '../design-system/theme';
+import { theme, Colors, Spacing, BorderRadius } from '../../../design-system/theme';
 
 interface PhotoStepProps {
   onNext: () => void;
@@ -54,7 +54,7 @@ export const PhotoStep: React.FC<PhotoStepProps> = ({ onNext, onSkip }) => {
       <View style={styles.stepHeader}>
         <Text style={styles.stepTitle}>上传照片解锁个性化分析</Text>
         <Text style={styles.stepSubtitle}>
-          上传一张全身照，帮助我们更好地分析体型和生成试衣效果
+          上传一张全身照，帮助我们更好地分析体型和生成试衣效�?
         </Text>
       </View>
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scrollContent}>
@@ -101,7 +101,7 @@ export const PhotoStep: React.FC<PhotoStepProps> = ({ onNext, onSkip }) => {
 
         {onSkip && (
           <TouchableOpacity style={styles.skipLink} onPress={onSkip} activeOpacity={0.7}>
-            <Text style={styles.skipLinkText}>跳过，稍后上传</Text>
+            <Text style={styles.skipLinkText}>跳过，稍后上�?/Text>
           </TouchableOpacity>
         )}
       </ScrollView>

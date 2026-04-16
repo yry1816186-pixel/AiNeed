@@ -21,7 +21,7 @@ import type { ClothingItem } from "../types/clothing";
 
 import type { ProfileStackParamList } from "../navigation/types";
 import type { RootStackParamList } from "../types/navigation";
-import { DesignTokens } from "../design-system/theme/tokens/design-tokens";
+import { DesignTokens } from "../design-system/theme";
 
 type BrandRoute = RouteProp<ProfileStackParamList, "Brand">;
 type Navigation = NativeStackNavigationProp<RootStackParamList>;

@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Dimensions } from "react-native";
+import { DesignTokens } from "../../../design-system/theme/tokens/design-tokens";
 import { Ionicons } from "../../../polyfills/expo-vector-icons";
 import { LinearGradient } from "../../../polyfills/expo-linear-gradient";
 import Animated, {
@@ -10,7 +11,7 @@ import Animated, {
   FadeIn,
   SlideInUp,
 } from "react-native-reanimated";
-import { theme, Colors, Spacing, BorderRadius, Shadows } from '../design-system/theme';
+import { theme, Colors, Spacing, BorderRadius, Shadows } from '../../../design-system/theme';
 
 const { width: _SCREEN_WIDTH } = Dimensions.get("window");
 
@@ -83,7 +84,7 @@ export const CompleteStep: React.FC<CompleteStepProps> = ({ onComplete }) => {
       </View>
 
       <Animated.View entering={FadeIn.duration(400).delay(400)} style={styles.textContainer}>
-        <Text style={styles.mainTitle}>设置完成！</Text>
+        <Text style={styles.mainTitle}>设置完成!</Text>
         <Text style={styles.mainSubtitle}>你的个人档案已创建，AI 造型师已准备就绪</Text>
       </Animated.View>
 
@@ -100,7 +101,7 @@ export const CompleteStep: React.FC<CompleteStepProps> = ({ onComplete }) => {
 
       <Animated.View entering={FadeIn.duration(400).delay(800)} style={styles.buttonContainer}>
         <TouchableOpacity style={styles.exploreButton} onPress={onComplete} activeOpacity={0.7}>
-          <Text style={styles.exploreButtonText}>开始探索</Text>
+          <Text style={styles.exploreButtonText}>开始探�?/Text>
           <Ionicons name="arrow-forward-outline" size={20} color={DesignTokens.colors.neutral.white} />
         </TouchableOpacity>
       </Animated.View>

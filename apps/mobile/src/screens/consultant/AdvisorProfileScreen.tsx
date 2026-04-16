@@ -15,7 +15,7 @@ import { CaseCard } from "../../components/consultant/CaseCard";
 import { consultantApi } from "../../services/api/consultant.api";
 import type { ConsultantProfile } from "../../types/consultant";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { DesignTokens } from "../../design-system/theme/tokens/design-tokens";
+import { DesignTokens } from "../../design-system/theme";
 
 export const AdvisorProfileScreen: React.FC = () => {
   const insets = useSafeAreaInsets();
@@ -155,7 +155,7 @@ export const AdvisorProfileScreen: React.FC = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#FFFFFF" },
+  container: { flex: 1, backgroundColor: DesignTokens.colors.backgrounds.primary },
   loadingContainer: { flex: 1, justifyContent: "center", alignItems: "center" },
   header: {
     flexDirection: "row",
@@ -180,7 +180,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     marginBottom: 12,
   },
-  avatarPlaceholderText: { color: "#FFFFFF", fontSize: 32, fontWeight: "600" },
+  avatarPlaceholderText: { color: DesignTokens.colors.backgrounds.primary, fontSize: 32, fontWeight: "600" },
   studioName: { fontSize: 24, fontWeight: "600", color: "#1A1A1A", marginBottom: 8 },
   specialtyRow: { flexDirection: "row", flexWrap: "wrap", gap: 6, marginBottom: 12 },
   specialtyBadge: {
@@ -219,7 +219,7 @@ const styles = StyleSheet.create({
     paddingBottom: 32,
     borderTopWidth: 1,
     borderTopColor: "#F0F0F0",
-    backgroundColor: "#FFFFFF",
+    backgroundColor: DesignTokens.colors.backgrounds.primary,
   },
   bookButton: {
     backgroundColor: "#C67B5C",
@@ -227,7 +227,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     alignItems: "center",
   },
-  bookButtonText: { color: "#FFFFFF", fontSize: 18, fontWeight: "600" },
+  bookButtonText: { color: DesignTokens.colors.backgrounds.primary, fontSize: 18, fontWeight: "600" },
 });
 
 export default AdvisorProfileScreen;

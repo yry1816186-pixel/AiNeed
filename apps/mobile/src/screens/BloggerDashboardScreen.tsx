@@ -298,7 +298,7 @@ const styles = StyleSheet.create({
   },
   periodTabActive: { backgroundColor: DesignTokens.colors.brand.terracotta },
   periodTabText: { fontSize: 14, color: theme.colors.textSecondary },
-  periodTabTextActive: { color: "#FFFFFF", fontWeight: "600" },
+  periodTabTextActive: { color: DesignTokens.colors.backgrounds.primary, fontWeight: "600" },
   metricsGrid: {
     flexDirection: "row",
     flexWrap: "wrap",

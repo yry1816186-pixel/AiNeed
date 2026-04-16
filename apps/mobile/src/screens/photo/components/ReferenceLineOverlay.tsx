@@ -7,7 +7,7 @@ import type {
   AlignmentLevel,
   OverallAlignment,
 } from "../../../hooks/useReferenceLines";
-import { DesignTokens } from "../../../design-system/theme/tokens/design-tokens";
+import { DesignTokens } from "../../../design-system/theme";
 
 interface ReferenceLineOverlayProps {
   referenceLines: ReferenceLines | null;

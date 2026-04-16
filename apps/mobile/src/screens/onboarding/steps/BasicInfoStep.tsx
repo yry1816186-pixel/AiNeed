@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, TextInput } from "react-native";
 import { Ionicons } from "../../../polyfills/expo-vector-icons";
 import Animated, { SlideInRight, SlideOutLeft, Layout } from "react-native-reanimated";
-import { theme, Colors, Spacing, BorderRadius } from '../design-system/theme';
+import { theme, Colors, Spacing, BorderRadius } from '../../../design-system/theme';
 import type { OnboardingFormData } from "../../../stores/onboardingStore";
 
 interface BasicInfoStepProps {

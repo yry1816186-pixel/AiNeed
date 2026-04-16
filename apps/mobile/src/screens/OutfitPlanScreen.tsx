@@ -17,7 +17,7 @@ import { Ionicons } from "@/src/polyfills/expo-vector-icons";
 import { theme } from '../design-system/theme';
 import { useAiStylistStore, type OutfitPlanDetail } from "../stores/aiStylistStore";
 import type { StylistStackParamList } from "../navigation/types";
-import { DesignTokens } from "../design-system/theme/tokens/design-tokens";
+import { DesignTokens } from "../design-system/theme";
 
 type OutfitPlanRoute = RouteProp<StylistStackParamList, "OutfitPlan">;
 

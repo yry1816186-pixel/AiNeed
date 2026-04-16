@@ -3,7 +3,8 @@ import { View, Text, StyleSheet, TouchableOpacity, Dimensions } from "react-nati
 import { Ionicons } from "../../../polyfills/expo-vector-icons";
 import { LinearGradient } from "../../../polyfills/expo-linear-gradient";
 import Animated, { SlideInRight } from "react-native-reanimated";
-import { theme, Colors, Spacing, BorderRadius, Shadows } from '../design-system/theme';
+import { theme, Colors, Spacing, BorderRadius, Shadows } from '../../../design-system/theme';
+import { DesignTokens } from "../../../design-system/theme/tokens/design-tokens";
 
 const { width: SCREEN_WIDTH } = Dimensions.get("window");
 
@@ -16,7 +17,7 @@ const FEATURES = [
   {
     icon: "color-palette-outline",
     title: "色彩偏好",
-    description: "了解你最适合的色系",
+    description: "了解你最适合的色彩",
   },
   {
     icon: "shirt-outline",
@@ -25,7 +26,7 @@ const FEATURES = [
   },
   {
     icon: "sparkles-outline",
-    title: "个性推荐",
+    title: "个性推�?,
     description: "AI 生成个性化建议",
   },
 ] as const;
@@ -44,9 +45,9 @@ export const StyleTestStep: React.FC<StyleTestStepProps> = ({ onNext, onSkip }) 
         end={{ x: 1, y: 1 }}
         style={styles.previewCard}
       >
-        <Ionicons name="sparkle-outline" size={64} color="#FFFFFF" />
+        <Ionicons name="sparkle-outline" size={64} color={DesignTokens.colors.backgrounds.primary} />
         <Text style={styles.previewTitle}>风格测试预览</Text>
-        <Text style={styles.previewSubtitle}>8 道精选题目 · 3 分钟完成</Text>
+        <Text style={styles.previewSubtitle}>8 道精选题�?· 3 分钟完成</Text>
       </LinearGradient>
     </View>
 
@@ -64,8 +65,8 @@ export const StyleTestStep: React.FC<StyleTestStepProps> = ({ onNext, onSkip }) 
 
     <View style={styles.actions}>
       <TouchableOpacity style={styles.startButton} onPress={onNext} activeOpacity={0.7}>
-        <Text style={styles.startButtonText}>开始测试</Text>
-        <Ionicons name="play-outline" size={20} color="#FFFFFF" />
+        <Text style={styles.startButtonText}>开始测�?/Text>
+        <Ionicons name="play-outline" size={20} color={DesignTokens.colors.backgrounds.primary} />
       </TouchableOpacity>
       {onSkip && (
         <TouchableOpacity style={styles.skipButton} onPress={onSkip} activeOpacity={0.7}>
@@ -113,7 +114,7 @@ const styles = StyleSheet.create({
   previewTitle: {
     fontSize: 20,
     fontWeight: "600",
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
     marginTop: Spacing[4],
   },
   previewSubtitle: {
@@ -172,7 +173,7 @@ const styles = StyleSheet.create({
   startButtonText: {
     fontSize: 16,
     fontWeight: "600",
-    color: "#FFFFFF",
+    color: DesignTokens.colors.backgrounds.primary,
   },
   skipButton: {
     marginTop: Spacing[4],

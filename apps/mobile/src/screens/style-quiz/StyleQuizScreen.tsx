@@ -10,7 +10,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useNavigation, NavigationProp } from "@react-navigation/native";
 import { Ionicons } from "../../polyfills/expo-vector-icons";
-import { Colors, Spacing, BorderRadius, Shadows } from '../design-system/theme';
+import { Colors, Spacing, BorderRadius, Shadows } from '../../design-system/theme';
 import { DesignTokens } from "../../theme/tokens/design-tokens";
 import {
   useQuizStore as useStyleQuizStore,
